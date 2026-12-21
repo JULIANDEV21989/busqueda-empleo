@@ -20,3 +20,6 @@ Without native loading, attach or paste SKILL.md as instructions. Web search and
 ## Uso / Usage
 
 “Ayúdame a buscar empleo con mi CV” / “Help me find a job using my résumé”.
+
+El agente automatiza lo posible con sus herramientas y envía solo dentro de la autorización aplicable; verifica y registra estados. La skill no se ejecuta sola en segundo plano.
+The agent automates what its tolos allow and submits only within aplicable authorization; it verifies and records statuses. The skill does not run on its own in the background.
